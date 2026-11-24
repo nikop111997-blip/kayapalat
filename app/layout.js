@@ -9,6 +9,7 @@ import AnalyticsScripts from "@/component/AnalyticsScripts";
 import GoogleTranslate from "@/component/GoogleTranslate";
 import Script from "next/script";
 import MetaAttributionCapture from "@/component/MetaAttributionCapture";
+import Clarity from "@/component/Clarity";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -63,7 +64,7 @@ export default function RootLayout({ children }) {
       className={`${geistSans.variable} ${geistMono.variable} ${manrope.variable} ${montserrat.variable} h-full antialiased scroll-smooth`}
     >
       <body className="min-h-full flex flex-col">
-
+<Clarity />
         {/* Website only */}
         <div className="print:hidden">
           <GoogleTranslate />
