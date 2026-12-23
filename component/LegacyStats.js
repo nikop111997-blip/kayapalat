@@ -78,12 +78,12 @@ const StatCard = ({ target, suffix, text }) => {
 export default function LegacySection() {
   const stats = [
     {
-      target: 12115,
+      target: 13210,
       suffix: '+',
       text: 'Executive Lives Transformed',
     },
     {
-      target: 74105,
+      target: 79065,
       suffix: '+',
       text: 'Kilos Permanently Lost',
     },
